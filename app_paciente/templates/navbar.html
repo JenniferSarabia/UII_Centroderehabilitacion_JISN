@@ -1,0 +1,74 @@
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#2b6cb0;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <i class="bi bi-hospital me-2"></i> Sistema de Administración
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="/">
+            <i class="bi bi-hospital me-2"></i> Inicio
+          </a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-file-medical me-2"></i> Pacientes
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/agregar_paciente/">Agregar Paciente</a></li>
+            <li><a class="dropdown-item" href="/ver_pacientes/">Ver Pacientes</a></li>
+          </ul>
+        </li>
+
+        <!-- TERAPEUTAS -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-person-heart me-2"></i> Terapeutas
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/agregar_terapeuta/">Agregar Terapeuta</a></li>
+            <li><a class="dropdown-item" href="/ver_terapeuta/">Ver Terapeuta</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-prescription me-2"></i> Terapias
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/agregar_terapia/">Agregar Terapia</a></li>
+            <li><a class="dropdown-item" href="/ver_terapias/">Ver Terapia</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-calendar-plus me-2"></i> Citas
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/agregar_cita/">Agregar Cita</a></li>
+            <li><a class="dropdown-item" href="/ver_citas/">Ver Cita</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            <i class="bi bi-receipt me-2"></i> Pagos
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/agregar_pago/">Agregar Pago</a></li>
+            <li><a class="dropdown-item" href="/ver_pagos/">Ver Pago</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
